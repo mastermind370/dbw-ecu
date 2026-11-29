@@ -1,0 +1,204 @@
+{
+  "stage": 2,
+  "kind": "bus",
+  "timestamp": "2026-11-29T14:12:36",
+  "target": "ELEGOO UNO R3 (ATmega328P @16 MHz)",
+  "port": "/dev/cu.usbmodem1101",
+  "duration_s": 60.0,
+  "baud": 115200,
+  "mac": {
+    "loop_period_ms": 10.0,
+    "loop_lateness": {
+      "n": 5899,
+      "mean_ms": 0.447,
+      "p50_ms": 0.479,
+      "p95_ms": 0.594,
+      "p99_ms": 0.618,
+      "max_ms": 0.698,
+      "min_ms": 0.0
+    },
+    "loop_overruns": 0,
+    "loop_resyncs": 0,
+    "ecu_frames_rx": {
+      "ECU_TrqReq_0x100": {
+        "ok": 6030,
+        "crc_err": 0,
+        "seq_err": 0,
+        "repeated": 0,
+        "lost": 0,
+        "bad_dlc": 0
+      },
+      "ECU_Status_0x101": {
+        "ok": 6030,
+        "crc_err": 0,
+        "seq_err": 0,
+        "repeated": 0,
+        "lost": 0,
+        "bad_dlc": 0
+      }
+    },
+    "ecu_trq_rate_hz": 99.69,
+    "framing_errors": 0,
+    "car_side_ecu_timeouts": 0,
+    "rtt": {
+      "n": 5848,
+      "mean_ms": 11.971,
+      "p50_ms": 11.936,
+      "p95_ms": 17.043,
+      "p99_ms": 18.141,
+      "max_ms": 19.621,
+      "min_ms": 5.171
+    },
+    "ecu_dwell": {
+      "n": 5848,
+      "mean_ms": 6.005,
+      "p50_ms": 6.1,
+      "p95_ms": 9.4,
+      "p99_ms": 9.5,
+      "max_ms": 9.6,
+      "min_ms": 1.4
+    },
+    "rtt_minus_dwell": {
+      "n": 5848,
+      "mean_ms": 5.965,
+      "p50_ms": 5.982,
+      "p95_ms": 7.82,
+      "p99_ms": 8.895,
+      "max_ms": 10.989,
+      "min_ms": 3.634
+    },
+    "t_reset_ack_s": 1.018
+  },
+  "ecu": {
+    "tick_period_us": 10000,
+    "scheduler": {
+      "ticks": 6007,
+      "release_jitter_avg_us": 2,
+      "release_jitter_max_us": 44,
+      "period_min_us": 9956,
+      "period_max_us": 10044,
+      "period_jitter_pp_us": 88,
+      "period_max_dev_us": 44,
+      "busy_avg_us": 1958,
+      "busy_max_us": 3948,
+      "cpu_load_avg_pct": 19.58,
+      "cpu_load_max_pct": 39.48,
+      "missed_releases": 0,
+      "overruns": 0
+    },
+    "tasks": [
+      {
+        "id": 0,
+        "name": "rx",
+        "runs": 6026,
+        "avg_us": 176,
+        "max_us": 336,
+        "budget_viol": 0
+      },
+      {
+        "id": 1,
+        "name": "in",
+        "runs": 6028,
+        "avg_us": 353,
+        "max_us": 384,
+        "budget_viol": 0
+      },
+      {
+        "id": 2,
+        "name": "ctl",
+        "runs": 5990,
+        "avg_us": 577,
+        "max_us": 628,
+        "budget_viol": 255
+      },
+      {
+        "id": 3,
+        "name": "tx",
+        "runs": 5992,
+        "avg_us": 479,
+        "max_us": 528,
+        "budget_viol": 255
+      },
+      {
+        "id": 4,
+        "name": "cmd",
+        "runs": 5994,
+        "avg_us": 9,
+        "max_us": 28,
+        "budget_viol": 0
+      },
+      {
+        "id": 5,
+        "name": "lcd",
+        "runs": 5996,
+        "avg_us": 78,
+        "max_us": 1360,
+        "budget_viol": 9
+      },
+      {
+        "id": 6,
+        "name": "hmi",
+        "runs": 600,
+        "avg_us": 430,
+        "max_us": 480,
+        "budget_viol": 0
+      },
+      {
+        "id": 7,
+        "name": "stat",
+        "runs": 2999,
+        "avg_us": 203,
+        "max_us": 252,
+        "budget_viol": 0
+      },
+      {
+        "id": 8,
+        "name": "tlm",
+        "runs": 600,
+        "avg_us": 147,
+        "max_us": 156,
+        "budget_viol": 0
+      },
+      {
+        "id": 9,
+        "name": "ram",
+        "runs": 60,
+        "avg_us": 673,
+        "max_us": 716,
+        "budget_viol": 0
+      },
+      {
+        "id": 10,
+        "name": "hb",
+        "runs": 120,
+        "avg_us": 9,
+        "max_us": 32,
+        "budget_viol": 0
+      }
+    ],
+    "ram_free_min_bytes": 672,
+    "tx_drops": 0,
+    "uptime_s": 61,
+    "ecu_rx_veh_speed": {
+      "ok": 6035,
+      "crc_err": 0,
+      "seq_err": 0,
+      "repeated": 0,
+      "lost": 0,
+      "bad_dlc": 0
+    },
+    "ecu_rx_link": {
+      "framing_errors": 0,
+      "speed_timeouts": 0,
+      "rx_queue_overflows": 0
+    },
+    "ecu_rx_hil_driver": {
+      "ok": 6041,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "ecu_tx_frames": 15663,
+    "ecu_diag_requests": 0
+  },
+  "ecu_rx_veh_speed_rate_hz": 100.0
+}

@@ -1,0 +1,145 @@
+{
+  "stage": 3,
+  "kind": "scheduler_timing_idle",
+  "timestamp": "2026-11-29T15:49:34",
+  "port": "/dev/cu.usbmodem1101",
+  "target": "ELEGOO UNO R3 (ATmega328P @16 MHz)",
+  "requested_duration_s": 60.0,
+  "timer_resolution_us": 4,
+  "tick_period_us": 10000,
+  "scheduler": {
+    "ticks": 6028,
+    "release_jitter_avg_us": 2,
+    "release_jitter_max_us": 20,
+    "period_min_us": 9980,
+    "period_max_us": 10020,
+    "period_jitter_pp_us": 40,
+    "period_max_dev_us": 20,
+    "busy_avg_us": 2077,
+    "busy_max_us": 3736,
+    "cpu_load_avg_pct": 20.77,
+    "cpu_load_max_pct": 37.36,
+    "missed_releases": 0,
+    "overruns": 0
+  },
+  "tasks": [
+    {
+      "id": 0,
+      "name": "rx",
+      "runs": 6007,
+      "avg_us": 12,
+      "max_us": 32,
+      "budget_viol": 0
+    },
+    {
+      "id": 1,
+      "name": "in",
+      "runs": 6009,
+      "avg_us": 595,
+      "max_us": 620,
+      "budget_viol": 0
+    },
+    {
+      "id": 2,
+      "name": "ctl",
+      "runs": 6011,
+      "avg_us": 615,
+      "max_us": 636,
+      "budget_viol": 255
+    },
+    {
+      "id": 3,
+      "name": "tx",
+      "runs": 6013,
+      "avg_us": 485,
+      "max_us": 504,
+      "budget_viol": 255
+    },
+    {
+      "id": 4,
+      "name": "cmd",
+      "runs": 6015,
+      "avg_us": 14,
+      "max_us": 52,
+      "budget_viol": 0
+    },
+    {
+      "id": 5,
+      "name": "lcd",
+      "runs": 6017,
+      "avg_us": 78,
+      "max_us": 1360,
+      "budget_viol": 18
+    },
+    {
+      "id": 6,
+      "name": "hmi",
+      "runs": 602,
+      "avg_us": 394,
+      "max_us": 424,
+      "budget_viol": 0
+    },
+    {
+      "id": 7,
+      "name": "stat",
+      "runs": 3010,
+      "avg_us": 198,
+      "max_us": 236,
+      "budget_viol": 0
+    },
+    {
+      "id": 8,
+      "name": "tlm",
+      "runs": 602,
+      "avg_us": 146,
+      "max_us": 152,
+      "budget_viol": 0
+    },
+    {
+      "id": 9,
+      "name": "ram",
+      "runs": 61,
+      "avg_us": 368,
+      "max_us": 392,
+      "budget_viol": 0
+    },
+    {
+      "id": 10,
+      "name": "hb",
+      "runs": 121,
+      "avg_us": 12,
+      "max_us": 32,
+      "budget_viol": 0
+    }
+  ],
+  "ram_free_min_bytes": 371,
+  "tx_drops": 0,
+  "uptime_s": 59,
+  "ecu_rx_veh_speed": {
+    "ok": 0,
+    "crc_err": 0,
+    "seq_err": 0,
+    "repeated": 0,
+    "lost": 0,
+    "bad_dlc": 0
+  },
+  "ecu_rx_link": {
+    "framing_errors": 0,
+    "speed_timeouts": 0,
+    "rx_queue_overflows": 0
+  },
+  "ecu_rx_hil_driver": {
+    "ok": 0,
+    "errors": 0,
+    "timeouts": 0
+  },
+  "ecu_tx_frames": 15608,
+  "ecu_diag_requests": 0,
+  "safety": {
+    "state": "NORMAL",
+    "failed": [],
+    "latched": [],
+    "reset_reason": "EXTERNAL",
+    "wdt_count": 0
+  }
+}

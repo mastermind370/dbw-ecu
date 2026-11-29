@@ -1,0 +1,23 @@
+{
+  "stage": 3,
+  "kind": "pedal_calibration",
+  "timestamp": "2026-11-29T15:48:09",
+  "t1_rest": 498,
+  "t1_full": 902,
+  "t2_rest": 246,
+  "t2_full": 448,
+  "t1_rest_V": 2.434,
+  "t1_full_V": 4.409,
+  "t2_rest_V": 1.202,
+  "t2_full_V": 2.19,
+  "track2_to_track1_ratio": 0.5,
+  "stored": {
+    "cmd": "i",
+    "status": 0,
+    "t1_rest": 498,
+    "t1_full": 902,
+    "t2_rest": 246,
+    "t2_full": 448,
+    "cal": "EE"
+  }
+}

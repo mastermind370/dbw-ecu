@@ -1,0 +1,103 @@
+{
+  "stage": 4,
+  "kind": "physical_faults",
+  "timestamp": "2026-11-29T16:42:49",
+  "target": "ELEGOO UNO R3 (ATmega328P @16 MHz)",
+  "method": "onset = first 100 Hz status frame with the raw fault flag; detection = first frame with the reaction (ECU-sampled, +-10 ms frame resolution)",
+  "passed": 2,
+  "total": 4,
+  "steps": [
+    {
+      "id": "PHY-1",
+      "action": "Pedal at REST. Unplug the A0 wire (track 1) from the UNO",
+      "expected_dtc": "P2122",
+      "expected_reaction": "DEGRADED",
+      "detection_ms": 16.6,
+      "ftti_ms": 100,
+      "dtc_status": [
+        "TF",
+        "TFTOC",
+        "PDTC",
+        "CDTC",
+        "TFSLC",
+        "WIR"
+      ],
+      "dtcs_failed": [
+        "P2122"
+      ],
+      "state": "DEGRADED",
+      "mil": true,
+      "lcd_hint": "LCD should show P2122",
+      "freeze_frame": {
+        "uptime_s": 13,
+        "speed_kmh": 0.04,
+        "pedal_pm": 0,
+        "torque_nm": 0,
+        "raw1": 0,
+        "raw2": 35,
+        "safety": "DEGRADED",
+        "cruise": "OFF",
+        "brake": false,
+        "hil_injection": false
+      },
+      "pass": true
+    },
+    {
+      "id": "PHY-2",
+      "action": "Pedal at REST. Unplug the A1 wire (track 2) from the UNO",
+      "expected_dtc": "P2127",
+      "expected_reaction": "DEGRADED",
+      "detection_ms": 20.4,
+      "ftti_ms": 100,
+      "dtc_status": [
+        "TF",
+        "TFTOC",
+        "PDTC",
+        "CDTC",
+        "TFSLC",
+        "WIR"
+      ],
+      "dtcs_failed": [
+        "P2127"
+      ],
+      "state": "DEGRADED",
+      "mil": true,
+      "lcd_hint": "LCD should show P2127",
+      "freeze_frame": {
+        "uptime_s": 30,
+        "speed_kmh": 0.04,
+        "pedal_pm": 0,
+        "torque_nm": 0,
+        "raw1": 72,
+        "raw2": 0,
+        "safety": "DEGRADED",
+        "cruise": "OFF",
+        "brake": false,
+        "hil_injection": false
+      },
+      "pass": true
+    },
+    {
+      "id": "PHY-3",
+      "action": "Connect A1 to 5V with a jumper wire (short to supply)",
+      "expected_dtc": "P2128",
+      "expected_reaction": "DEGRADED",
+      "detection_ms": 61.4,
+      "ftti_ms": 100,
+      "dtc_status": null,
+      "dtcs_failed": [
+        "P2127"
+      ],
+      "state": "DEGRADED",
+      "mil": true,
+      "lcd_hint": "LCD should show P2128",
+      "freeze_frame": null,
+      "pass": false
+    },
+    {
+      "id": "PHY-4",
+      "pass": false,
+      "error": "ECU not NORMAL before step"
+    }
+  ]
+}

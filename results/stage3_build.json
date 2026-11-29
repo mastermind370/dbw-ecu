@@ -1,0 +1,13 @@
+{
+  "stage": 3,
+  "kind": "build_size",
+  "timestamp": "2026-11-29T15:20:48",
+  "flash_used_bytes": 25260,
+  "flash_max_bytes": 32256,
+  "flash_used_pct": 78.3,
+  "ram_static_bytes": 1537,
+  "ram_max_bytes": 2048,
+  "ram_static_pct": 75.0,
+  "ram_left_for_stack_bytes": 511,
+  "warnings": 0
+}

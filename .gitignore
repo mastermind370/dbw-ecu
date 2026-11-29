@@ -1,0 +1,7 @@
+build/
+.venv/
+__pycache__/
+.pytest_cache/
+*.o
+.DS_Store
+results/*_raw.log

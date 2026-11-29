@@ -1,0 +1,53 @@
+{
+  "stage": 4,
+  "kind": "cruise",
+  "scenario": "flat",
+  "timestamp": "2026-11-29T16:43:36",
+  "target": "ELEGOO UNO R3 (ATmega328P @16 MHz)",
+  "metrics": {
+    "set_kmh": 0,
+    "error_10_to_40s": {
+      "n": 0
+    },
+    "brake_cancel_ms": 0.0,
+    "cruise_state_after_brake": "OFF"
+  },
+  "safety_states_seen": [
+    "DEGRADED"
+  ],
+  "bus_during_run": {
+    "rtt": {
+      "n": 4315,
+      "mean_ms": 12.209,
+      "p50_ms": 12.208,
+      "p95_ms": 17.235,
+      "p99_ms": 18.348,
+      "max_ms": 20.198,
+      "min_ms": 5.263
+    },
+    "ecu_frames_rx": {
+      "ECU_TrqReq_0x100": {
+        "ok": 4336,
+        "crc_err": 0,
+        "seq_err": 0,
+        "repeated": 0,
+        "lost": 0,
+        "bad_dlc": 0
+      },
+      "ECU_Status_0x101": {
+        "ok": 4336,
+        "crc_err": 0,
+        "seq_err": 0,
+        "repeated": 0,
+        "lost": 0,
+        "bad_dlc": 0
+      }
+    },
+    "loop_overruns": 0,
+    "car_side_ecu_timeouts": 0
+  },
+  "files": {
+    "csv": "results/stage4_cruise_flat.csv",
+    "png": "results/stage4_cruise_flat.png"
+  }
+}

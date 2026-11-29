@@ -1,0 +1,175 @@
+{
+  "singles": {
+    "injected": {
+      "drop_1_frame": 600,
+      "counter_skip_1": 600,
+      "crc_corrupt_1": 300,
+      "counter_repeat_1": 300,
+      "speed_glitch_1": 100,
+      "pedal_glitch_2_samples": 100
+    },
+    "total": 2000,
+    "ecu_counter_delta": {
+      "crc_err": 300,
+      "repeated": 300,
+      "lost": 1500,
+      "seq_err": 0
+    },
+    "expected_counter_delta": {
+      "crc_err": 300,
+      "repeated": 300,
+      "lost": 1500
+    },
+    "counters_match": true,
+    "status_frames_not_normal": 0,
+    "pass": true
+  },
+  "bursts": {
+    "crc_burst": {
+      "n": 15,
+      "expected_dtc": "U0415",
+      "ftti_ms": 150,
+      "detected": 15,
+      "dtc_confirmed": 15,
+      "within_ftti": 15,
+      "latency": {
+        "n": 15,
+        "min_ms": 42.1,
+        "mean_ms": 51.9,
+        "p95_ms": 56.0,
+        "max_ms": 56.0
+      },
+      "pass": true
+    },
+    "counter_repeat_burst": {
+      "n": 15,
+      "expected_dtc": "U0415",
+      "ftti_ms": 150,
+      "detected": 15,
+      "dtc_confirmed": 15,
+      "within_ftti": 15,
+      "latency": {
+        "n": 15,
+        "min_ms": 47.8,
+        "mean_ms": 54.1,
+        "p95_ms": 61.4,
+        "max_ms": 66.5
+      },
+      "pass": true
+    },
+    "bus_silence": {
+      "n": 15,
+      "expected_dtc": "U0121",
+      "ftti_ms": 200,
+      "detected": 15,
+      "dtc_confirmed": 15,
+      "within_ftti": 15,
+      "latency": {
+        "n": 15,
+        "min_ms": 105.0,
+        "mean_ms": 111.9,
+        "p95_ms": 116.1,
+        "max_ms": 117.3
+      },
+      "pass": true
+    },
+    "delay_150ms": {
+      "n": 15,
+      "expected_dtc": "U0121",
+      "ftti_ms": 200,
+      "detected": 15,
+      "dtc_confirmed": 15,
+      "within_ftti": 15,
+      "latency": {
+        "n": 15,
+        "min_ms": 110.1,
+        "mean_ms": 113.5,
+        "p95_ms": 116.4,
+        "max_ms": 116.9
+      },
+      "pass": true
+    },
+    "speed_implausible": {
+      "n": 15,
+      "expected_dtc": "P0501",
+      "ftti_ms": 100,
+      "detected": 15,
+      "dtc_confirmed": 15,
+      "within_ftti": 15,
+      "latency": {
+        "n": 15,
+        "min_ms": 27.5,
+        "mean_ms": 31.5,
+        "p95_ms": 36.7,
+        "max_ms": 37.1
+      },
+      "pass": true
+    },
+    "pedal_track1_open": {
+      "n": 15,
+      "expected_dtc": "P2122",
+      "ftti_ms": 100,
+      "detected": 15,
+      "dtc_confirmed": 15,
+      "within_ftti": 15,
+      "latency": {
+        "n": 15,
+        "min_ms": 28.1,
+        "mean_ms": 32.8,
+        "p95_ms": 36.7,
+        "max_ms": 38.8
+      },
+      "pass": true
+    },
+    "pedal_correlation": {
+      "n": 15,
+      "expected_dtc": "P2138",
+      "ftti_ms": 200,
+      "detected": 15,
+      "dtc_confirmed": 15,
+      "within_ftti": 15,
+      "latency": {
+        "n": 15,
+        "min_ms": 97.8,
+        "mean_ms": 103.7,
+        "p95_ms": 109.3,
+        "max_ms": 109.6
+      },
+      "pass": true
+    }
+  },
+  "last_dtc_detail": {
+    "code": "P2138",
+    "status": "0xAF",
+    "bits": [
+      "TF",
+      "TFTOC",
+      "PDTC",
+      "CDTC",
+      "TFSLC",
+      "WIR"
+    ],
+    "freeze_frame": {
+      "uptime_s": 542,
+      "speed_kmh": 60.07,
+      "pedal_pm": 190,
+      "torque_nm": 111,
+      "raw1": 579,
+      "raw2": 337,
+      "safety": "DEGRADED",
+      "cruise": "OFF",
+      "brake": false,
+      "hil_injection": true
+    },
+    "others_failed": []
+  },
+  "stage": 4,
+  "kind": "fault_campaign",
+  "timestamp": "2026-11-29T16:03:38",
+  "target": "ELEGOO UNO R3 (ATmega328P @16 MHz)",
+  "total_injections": 2105,
+  "burst_injections": 105,
+  "bursts_within_ftti": 105,
+  "worst_latency_ms": 117.3,
+  "pass": true
+}

@@ -1,0 +1,103 @@
+{
+  "stage": 1,
+  "kind": "scheduler_timing",
+  "timestamp": "2026-11-29T13:36:11",
+  "port": "/dev/cu.usbmodem1101",
+  "target": "ELEGOO UNO R3 (ATmega328P @16 MHz)",
+  "requested_duration_s": 60.0,
+  "telemetry_T_lines_per_s": 10.0,
+  "timer_resolution_us": 4,
+  "tick_period_us": 10000,
+  "scheduler": {
+    "ticks": 6096,
+    "release_jitter_avg_us": 1,
+    "release_jitter_max_us": 16,
+    "period_min_us": 9984,
+    "period_max_us": 10012,
+    "period_jitter_pp_us": 28,
+    "period_max_dev_us": 16,
+    "busy_avg_us": 828,
+    "busy_max_us": 2484,
+    "cpu_load_avg_pct": 8.28,
+    "cpu_load_max_pct": 24.84,
+    "missed_releases": 0,
+    "overruns": 0
+  },
+  "tasks": [
+    {
+      "id": 0,
+      "name": "in",
+      "runs": 6007,
+      "avg_us": 430,
+      "max_us": 452,
+      "budget_viol": 6007
+    },
+    {
+      "id": 1,
+      "name": "ctl",
+      "runs": 6017,
+      "avg_us": 46,
+      "max_us": 72,
+      "budget_viol": 0
+    },
+    {
+      "id": 2,
+      "name": "cmd",
+      "runs": 6027,
+      "avg_us": 12,
+      "max_us": 28,
+      "budget_viol": 0
+    },
+    {
+      "id": 3,
+      "name": "lcd",
+      "runs": 6037,
+      "avg_us": 71,
+      "max_us": 1236,
+      "budget_viol": 17
+    },
+    {
+      "id": 4,
+      "name": "hmi",
+      "runs": 605,
+      "avg_us": 566,
+      "max_us": 600,
+      "budget_viol": 585
+    },
+    {
+      "id": 5,
+      "name": "tlm",
+      "runs": 606,
+      "avg_us": 696,
+      "max_us": 716,
+      "budget_viol": 606
+    },
+    {
+      "id": 6,
+      "name": "stat",
+      "runs": 606,
+      "avg_us": 510,
+      "max_us": 632,
+      "budget_viol": 45
+    },
+    {
+      "id": 7,
+      "name": "ram",
+      "runs": 61,
+      "avg_us": 593,
+      "max_us": 636,
+      "budget_viol": 0
+    },
+    {
+      "id": 8,
+      "name": "hb",
+      "runs": 122,
+      "avg_us": 9,
+      "max_us": 12,
+      "budget_viol": 0
+    }
+  ],
+  "ram_free_min_bytes": 658,
+  "tx_drops": 0,
+  "uptime_s": 59
+}

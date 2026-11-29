@@ -1,0 +1,76 @@
+{
+  "kind": "sil_cruise",
+  "note": "SIL: host-compiled controller, not hardware",
+  "flat": {
+    "set_kmh": 100,
+    "error_10_to_40s": {
+      "n": 3000,
+      "mean_kmh": -0.0,
+      "rms_kmh": 0.003,
+      "max_abs_kmh": 0.005,
+      "min_kmh": -0.005,
+      "max_kmh": 0.005
+    },
+    "brake_cancel_ms": 20.0,
+    "cruise_state_after_brake": "STANDBY"
+  },
+  "hill": {
+    "set_kmh": 100,
+    "grade_max_pct": 5.0,
+    "error_climb_15_to_50s": {
+      "n": 3500,
+      "mean_kmh": -0.26,
+      "rms_kmh": 0.542,
+      "max_abs_kmh": 1.538,
+      "min_kmh": -1.538,
+      "max_kmh": 0.058
+    },
+    "error_crest_50_to_70s": {
+      "n": 2000,
+      "mean_kmh": 0.455,
+      "rms_kmh": 0.718,
+      "max_abs_kmh": 1.539,
+      "min_kmh": -0.058,
+      "max_kmh": 1.539
+    },
+    "error_steady_on_hill_35_to_50s": {
+      "n": 1500,
+      "mean_kmh": 0.0,
+      "rms_kmh": 0.004,
+      "max_abs_kmh": 0.015,
+      "min_kmh": -0.005,
+      "max_kmh": 0.015
+    },
+    "error_overall_10_to_75s": {
+      "n": 6500,
+      "mean_kmh": -0.0,
+      "rms_kmh": 0.563,
+      "max_abs_kmh": 1.539,
+      "min_kmh": -1.538,
+      "max_kmh": 1.539
+    }
+  },
+  "setchange": {
+    "set_from_kmh": 80,
+    "set_to_kmh": 100,
+    "rise_10_90_s": 7.97,
+    "overshoot_kmh": 0.134,
+    "settling_1kmh_s": 9.56,
+    "error_steady_45_to_55s": {
+      "n": 1000,
+      "mean_kmh": -0.001,
+      "rms_kmh": 0.003,
+      "max_abs_kmh": 0.005,
+      "min_kmh": -0.005,
+      "max_kmh": 0.005
+    },
+    "error_before_step_10_to_20s": {
+      "n": 1000,
+      "mean_kmh": -0.001,
+      "rms_kmh": 0.004,
+      "max_abs_kmh": 0.006,
+      "min_kmh": -0.005,
+      "max_kmh": 0.006
+    }
+  }
+}

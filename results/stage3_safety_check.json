@@ -1,0 +1,529 @@
+{
+  "stage": 3,
+  "kind": "safety_check",
+  "timestamp": "2026-11-29T15:21:58",
+  "target": "ELEGOO UNO R3 (ATmega328P @16 MHz)",
+  "method": "HIL injection, latency measured on the Mac (upper bound, includes transport)",
+  "dtc_table": {
+    "P2122": "APP track 1 circuit low",
+    "P2123": "APP track 1 circuit high",
+    "P2127": "APP track 2 circuit low",
+    "P2128": "APP track 2 circuit high",
+    "P2138": "APP track 1/2 correlation",
+    "P2299": "brake/accelerator override (BTO)",
+    "U0121": "lost communication: vehicle speed (ABS)",
+    "U0415": "invalid data: vehicle speed (E2E)",
+    "P0501": "vehicle speed implausible",
+    "P0606": "processor fault: watchdog reset",
+    "P0607": "scheduler overrun",
+    "P062F": "EEPROM calibration invalid"
+  },
+  "passed": 14,
+  "total": 14,
+  "checks": [
+    {
+      "id": "SR-01a",
+      "check": "APP track 1 circuit low (open)",
+      "injected": "raw1=0",
+      "latency_ms": 36.9,
+      "ftti_ms": 100,
+      "detected": true,
+      "dtc": {
+        "code": "P2122",
+        "status": "0xAF",
+        "bits": [
+          "TF",
+          "TFTOC",
+          "PDTC",
+          "CDTC",
+          "TFSLC",
+          "WIR"
+        ],
+        "freeze_frame": {
+          "uptime_s": 2,
+          "speed_kmh": 0.41,
+          "pedal_pm": 189,
+          "torque_nm": 234,
+          "raw1": 0,
+          "raw2": 286,
+          "safety": "DEGRADED",
+          "cruise": "OFF",
+          "brake": false,
+          "hil_injection": true
+        },
+        "others_failed": []
+      },
+      "dtc_ok": true,
+      "reaction": "DEGRADED, other track used, torque <= 400 Nm",
+      "ok_torque_limited": true,
+      "mil": true,
+      "pass": true
+    },
+    {
+      "id": "SR-01b",
+      "check": "APP track 1 circuit high (short to 5 V)",
+      "injected": "raw1=1023",
+      "latency_ms": 32.3,
+      "ftti_ms": 100,
+      "detected": true,
+      "dtc": {
+        "code": "P2123",
+        "status": "0xAF",
+        "bits": [
+          "TF",
+          "TFTOC",
+          "PDTC",
+          "CDTC",
+          "TFSLC",
+          "WIR"
+        ],
+        "freeze_frame": {
+          "uptime_s": 5,
+          "speed_kmh": 0.43,
+          "pedal_pm": 189,
+          "torque_nm": 234,
+          "raw1": 1023,
+          "raw2": 286,
+          "safety": "DEGRADED",
+          "cruise": "OFF",
+          "brake": false,
+          "hil_injection": true
+        },
+        "others_failed": []
+      },
+      "dtc_ok": true,
+      "reaction": "DEGRADED, other track used, torque <= 400 Nm",
+      "ok_torque_limited": true,
+      "mil": true,
+      "pass": true
+    },
+    {
+      "id": "SR-02a",
+      "check": "APP track 2 circuit low (open)",
+      "injected": "raw2=0",
+      "latency_ms": 30.7,
+      "ftti_ms": 100,
+      "detected": true,
+      "dtc": {
+        "code": "P2127",
+        "status": "0xAF",
+        "bits": [
+          "TF",
+          "TFTOC",
+          "PDTC",
+          "CDTC",
+          "TFSLC",
+          "WIR"
+        ],
+        "freeze_frame": {
+          "uptime_s": 7,
+          "speed_kmh": 0.44,
+          "pedal_pm": 190,
+          "torque_nm": 236,
+          "raw1": 579,
+          "raw2": 0,
+          "safety": "DEGRADED",
+          "cruise": "OFF",
+          "brake": false,
+          "hil_injection": true
+        },
+        "others_failed": []
+      },
+      "dtc_ok": true,
+      "reaction": "DEGRADED, other track used, torque <= 400 Nm",
+      "ok_torque_limited": true,
+      "mil": true,
+      "pass": true
+    },
+    {
+      "id": "SR-02b",
+      "check": "APP track 2 circuit high (short to 5 V)",
+      "injected": "raw2=1023",
+      "latency_ms": 39.6,
+      "ftti_ms": 100,
+      "detected": true,
+      "dtc": {
+        "code": "P2128",
+        "status": "0xAF",
+        "bits": [
+          "TF",
+          "TFTOC",
+          "PDTC",
+          "CDTC",
+          "TFSLC",
+          "WIR"
+        ],
+        "freeze_frame": {
+          "uptime_s": 10,
+          "speed_kmh": 0.46,
+          "pedal_pm": 190,
+          "torque_nm": 236,
+          "raw1": 579,
+          "raw2": 1023,
+          "safety": "DEGRADED",
+          "cruise": "OFF",
+          "brake": false,
+          "hil_injection": true
+        },
+        "others_failed": []
+      },
+      "dtc_ok": true,
+      "reaction": "DEGRADED, other track used, torque <= 400 Nm",
+      "ok_torque_limited": true,
+      "mil": true,
+      "pass": true
+    },
+    {
+      "id": "SR-03",
+      "check": "APP track 1/2 correlation (> 10 %)",
+      "injected": "track2 at 45 %% vs track1 at 20 %%",
+      "latency_ms": 104.4,
+      "ftti_ms": 200,
+      "detected": true,
+      "dtc": {
+        "code": "P2138",
+        "status": "0xAF",
+        "bits": [
+          "TF",
+          "TFTOC",
+          "PDTC",
+          "CDTC",
+          "TFSLC",
+          "WIR"
+        ],
+        "freeze_frame": {
+          "uptime_s": 12,
+          "speed_kmh": 0.51,
+          "pedal_pm": 190,
+          "torque_nm": 235,
+          "raw1": 579,
+          "raw2": 336,
+          "safety": "DEGRADED",
+          "cruise": "OFF",
+          "brake": false,
+          "hil_injection": true
+        },
+        "others_failed": []
+      },
+      "dtc_ok": true,
+      "reaction": "DEGRADED, lower track used",
+      "ok_lower_track": true,
+      "pass": true
+    },
+    {
+      "id": "SR-04",
+      "check": "both APP tracks lost",
+      "injected": "raw1=0, raw2=0",
+      "latency_ms": 31.3,
+      "ftti_ms": 100,
+      "detected": true,
+      "dtc": {
+        "code": "P2122",
+        "status": "0xAF",
+        "bits": [
+          "TF",
+          "TFTOC",
+          "PDTC",
+          "CDTC",
+          "TFSLC",
+          "WIR"
+        ],
+        "freeze_frame": {
+          "uptime_s": 14,
+          "speed_kmh": 0.41,
+          "pedal_pm": 0,
+          "torque_nm": -1,
+          "raw1": 0,
+          "raw2": 0,
+          "safety": "SAFE_STOP",
+          "cruise": "OFF",
+          "brake": false,
+          "hil_injection": true
+        },
+        "others_failed": [
+          "P2127"
+        ]
+      },
+      "dtc_ok": true,
+      "reaction": "SAFE_STOP, torque <= 0, throttle closed",
+      "ok_no_propulsion": true,
+      "pass": true
+    },
+    {
+      "id": "SR-05",
+      "check": "brake + accelerator (BTO)",
+      "injected": "brake while pedal 50 %",
+      "latency_ms": 39.7,
+      "ftti_ms": 100,
+      "detected": true,
+      "dtc": {
+        "code": "P2299",
+        "status": "0x2F",
+        "bits": [
+          "TF",
+          "TFTOC",
+          "PDTC",
+          "CDTC",
+          "TFSLC"
+        ],
+        "freeze_frame": {
+          "uptime_s": 17,
+          "speed_kmh": 50.81,
+          "pedal_pm": 0,
+          "torque_nm": 753,
+          "raw1": 701,
+          "raw2": 347,
+          "safety": "NORMAL",
+          "cruise": "OFF",
+          "brake": true,
+          "hil_injection": true
+        },
+        "others_failed": []
+      },
+      "dtc_ok": true,
+      "reaction": "pedal ignored (coast torque) until released, no MIL",
+      "ok_torque_cut": true,
+      "pass": true
+    },
+    {
+      "id": "SR-06",
+      "check": "brake cancels cruise",
+      "injected": "brake pressed at 100 km/h, cruise active",
+      "latency_ms": 30.7,
+      "ftti_ms": 100,
+      "detected": true,
+      "ok_cruise_was_active": true,
+      "pass": true
+    },
+    {
+      "id": "SR-07",
+      "check": "vehicle speed message lost",
+      "injected": "VEH_Speed stopped",
+      "latency_ms": 109.9,
+      "ftti_ms": 200,
+      "detected": true,
+      "dtc": {
+        "code": "U0121",
+        "status": "0xAF",
+        "bits": [
+          "TF",
+          "TFTOC",
+          "PDTC",
+          "CDTC",
+          "TFSLC",
+          "WIR"
+        ],
+        "freeze_frame": {
+          "uptime_s": 23,
+          "speed_kmh": 59.7,
+          "pedal_pm": 0,
+          "torque_nm": -80,
+          "raw1": 498,
+          "raw2": 246,
+          "safety": "DEGRADED",
+          "cruise": "STANDBY",
+          "brake": false,
+          "hil_injection": true
+        },
+        "others_failed": []
+      },
+      "dtc_ok": true,
+      "pass": true,
+      "recovery_ms": 1004.7,
+      "ok_recovered": true
+    },
+    {
+      "id": "SR-08a",
+      "check": "E2E: corrupted CRC",
+      "injected": "every VEH_Speed frame",
+      "latency_ms": 50.3,
+      "ftti_ms": 150,
+      "detected": true,
+      "dtc": {
+        "code": "U0415",
+        "status": "0xAF",
+        "bits": [
+          "TF",
+          "TFTOC",
+          "PDTC",
+          "CDTC",
+          "TFSLC",
+          "WIR"
+        ],
+        "freeze_frame": {
+          "uptime_s": 26,
+          "speed_kmh": 59.73,
+          "pedal_pm": 0,
+          "torque_nm": -80,
+          "raw1": 498,
+          "raw2": 246,
+          "safety": "DEGRADED",
+          "cruise": "OFF",
+          "brake": false,
+          "hil_injection": true
+        },
+        "others_failed": [
+          "U0121"
+        ]
+      },
+      "dtc_ok": true,
+      "pass": true
+    },
+    {
+      "id": "SR-08b",
+      "check": "E2E: repeated alive counter",
+      "injected": "every VEH_Speed frame",
+      "latency_ms": 49.0,
+      "ftti_ms": 150,
+      "detected": true,
+      "dtc": {
+        "code": "U0415",
+        "status": "0xAF",
+        "bits": [
+          "TF",
+          "TFTOC",
+          "PDTC",
+          "CDTC",
+          "TFSLC",
+          "WIR"
+        ],
+        "freeze_frame": {
+          "uptime_s": 29,
+          "speed_kmh": 59.7,
+          "pedal_pm": 0,
+          "torque_nm": -80,
+          "raw1": 498,
+          "raw2": 246,
+          "safety": "DEGRADED",
+          "cruise": "OFF",
+          "brake": false,
+          "hil_injection": true
+        },
+        "others_failed": [
+          "U0121"
+        ]
+      },
+      "dtc_ok": true,
+      "pass": true
+    },
+    {
+      "id": "SR-09",
+      "check": "implausible vehicle speed (+40 km/h jump)",
+      "injected": "speed signal +40 km/h",
+      "latency_ms": 30.2,
+      "ftti_ms": 100,
+      "detected": true,
+      "dtc": {
+        "code": "P0501",
+        "status": "0xAF",
+        "bits": [
+          "TF",
+          "TFTOC",
+          "PDTC",
+          "CDTC",
+          "TFSLC",
+          "WIR"
+        ],
+        "freeze_frame": {
+          "uptime_s": 32,
+          "speed_kmh": 59.71,
+          "pedal_pm": 0,
+          "torque_nm": -80,
+          "raw1": 498,
+          "raw2": 246,
+          "safety": "DEGRADED",
+          "cruise": "OFF",
+          "brake": false,
+          "hil_injection": true
+        },
+        "others_failed": []
+      },
+      "dtc_ok": true,
+      "pass": true
+    },
+    {
+      "id": "SR-10",
+      "check": "software lock-up -> hardware watchdog",
+      "injected": "endless loop in a task",
+      "latency_ms": 207.8,
+      "ftti_ms": 1000,
+      "detected": true,
+      "dtc": {
+        "code": "P0606",
+        "status": "0xAF",
+        "bits": [
+          "TF",
+          "TFTOC",
+          "PDTC",
+          "CDTC",
+          "TFSLC",
+          "WIR"
+        ],
+        "freeze_frame": {
+          "uptime_s": 0,
+          "speed_kmh": 0.0,
+          "pedal_pm": 0,
+          "torque_nm": 0,
+          "raw1": 0,
+          "raw2": 0,
+          "safety": "NORMAL",
+          "cruise": "OFF",
+          "brake": false,
+          "hil_injection": false
+        },
+        "others_failed": []
+      },
+      "dtc_ok": true,
+      "reaction": "reset (60 ms pre-warning ISR, 120 ms reset), reboot DEGRADED",
+      "boot": {
+        "cmd": "B",
+        "status": 0,
+        "version": "0.3.0",
+        "stage": 3,
+        "cal": "EE",
+        "reset_reason": "WATCHDOG",
+        "wdt_count": 1,
+        "n_tasks": 11
+      },
+      "ok_reason_watchdog": true,
+      "ok_degraded_after_reboot": true,
+      "pass": true,
+      "note": "latency = hang command sent -> boot frame received (includes reboot + setup)"
+    },
+    {
+      "id": "SR-11",
+      "check": "scheduler overrun (tick > 10 ms)",
+      "injected": "5 consecutive 11 ms ticks",
+      "latency_ms": 68.2,
+      "ftti_ms": 150,
+      "detected": true,
+      "dtc": {
+        "code": "P0607",
+        "status": "0xAF",
+        "bits": [
+          "TF",
+          "TFTOC",
+          "PDTC",
+          "CDTC",
+          "TFSLC",
+          "WIR"
+        ],
+        "freeze_frame": {
+          "uptime_s": 2,
+          "speed_kmh": 0.04,
+          "pedal_pm": 0,
+          "torque_nm": 0,
+          "raw1": 498,
+          "raw2": 246,
+          "safety": "DEGRADED",
+          "cruise": "OFF",
+          "brake": false,
+          "hil_injection": true
+        },
+        "others_failed": []
+      },
+      "dtc_ok": true,
+      "pass": true
+    }
+  ]
+}
